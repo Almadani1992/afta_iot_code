@@ -1,0 +1,20 @@
+{
+ "site": "unsw",
+ "source_file": "f7546561558c07c5_NFV3DATA-A11964_A11964/data/NF-UNSW-NB15-v3.csv",
+ "rows_in_release": 2365424,
+ "keep": 0.6,
+ "rows_kept": 1419321,
+ "attack_rate": 0.05423861127961892,
+ "family_counts": {
+  "Benign": 1342339,
+  "Exploits": 25745,
+  "Fuzzers": 20358,
+  "Generic": 11929,
+  "Reconnaissance": 10214,
+  "DoS": 3639,
+  "Backdoor": 2811,
+  "Shellcode": 1435,
+  "Analysis": 763,
+  "Worms": 88
+ }
+}

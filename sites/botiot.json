@@ -1,0 +1,15 @@
+{
+ "site": "botiot",
+ "source_file": "d509c9db7490cf92_NFV3DATA-A11964_A11964/data/NF-BoT-IoT-v3.csv",
+ "rows_in_release": 16933808,
+ "keep": 0.085,
+ "rows_kept": 1440708,
+ "attack_rate": 0.9969646868067644,
+ "family_counts": {
+  "DoS": 683810,
+  "DDoS": 607936,
+  "Reconnaissance": 144453,
+  "Benign": 4373,
+  "Theft": 136
+ }
+}
